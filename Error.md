@@ -1,0 +1,3 @@
+This doesn't work...
+
+`TypeError: Cannot read property 'send_command' of undefined`
